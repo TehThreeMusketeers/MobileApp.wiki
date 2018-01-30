@@ -1,8 +1,8 @@
 # The way claiming a device works - an overview
 
-_### Terminology: _
-_Server - meaning our VM server_
-_Cloud - meaning the Particle cloud_
+_Terminology:
+Server - our VM server
+Cloud - the particle cloud_
 
 ## Setup steps
 
