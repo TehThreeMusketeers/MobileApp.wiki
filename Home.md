@@ -18,7 +18,7 @@ Try again. If it still isn't working, try [resetting the claim code](https://git
 
 ### There's some weird code running on the photon that breaks everything
 
-Either flash tinker or flash factory firmware as show [here](https://github.com/rickkas7/photonreset#resetting-firmware)
+Either flash tinker or flash factory firmware as shown [here](https://github.com/rickkas7/photonreset#resetting-firmware)
 
 ### My photon gets claimed, but never goes online (breathing cyan)
 Either the internet is being shit again in the lab, or there's too many wi-fi networks saved on the photon. Wait a while, try again using a different access point. If it doesn't work, do a Wi-Fi network reset by holding down SETUP button for 10 seconds, until it starts blinking blue rapidly.
