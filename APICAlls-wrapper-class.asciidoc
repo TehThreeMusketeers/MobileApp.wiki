@@ -1,0 +1,27 @@
+**Setup**
+
+    //Create APICalls object
+    APICalls api = new APICalls(getApplicationContext());
+
+
+**Get All Device Types**
+
+    //The getAllDeviceTypes returns a Hashmap with all <id,value> pairs
+    HashMap<Integer,String> deviceTypes = api.getAllDeviceTypes();
+
+**Register Photon**
+
+   //Register a photon under the user profile on the server
+   api.registerPhoton(devID,devType) //String devID, int devType
+
+**Get All Photons**
+   //Get all photons for logged in user
+   HashMap<Integer,Photon> allDevices = api.getAllPhotons();
+
+
+**Photon Class Has Following Getter Methods**
+
+   getId();         //Int
+   getDeviceType(); //String
+   getDeviceName(); //String
+   getDeviceId();   //String
