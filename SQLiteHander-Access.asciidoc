@@ -1,23 +1,48 @@
 **Database Structure**
 
-    private static final String TABLE_USER = "user"; //table name
-    private static final String KEY_ID = "id";
-    private static final String KEY_UID = "uid";
-    private static final String KEY_FIRST_NAME = "first_name";
-    private static final String KEY_LAST_NAME = "last_name";
-    private static final String KEY_EMAIL = "email";
-    private static final String KEY_ACCESS_TOKEN = "access_token";
-    private static final String KEY_SESSION_TOKEN = "session_token";
-    private static final String KEY_REFRESH_TOKEN = "refresh_token";
+    // Table Names table name
+    private static final String TABLE_USER = "user";
+    private static final String TABLE_PHOTON = "photons";
+    private static final String TABLE_GROUPS = "groups";
+    // Table Columns user
+    private static final String KEY_DB_UID = "dbID";
+    private static final String KEY_USER_UID = "id";
+    private static final String KEY_USER_FIRST_NAME = "first_name";
+    private static final String KEY_USER_LAST_NAME = "last_name";
+    private static final String KEY_USER_EMAIL = "email";
+    private static final String KEY_USER_ACCESS_TOKEN = "access_token";
+    private static final String KEY_USER_SESSION_TOKEN = "session_token";
+    private static final String KEY_USER_REFRESH_TOKEN = "refresh_token";
+    // Table Columns photons
+    private static final String KEY_DB_PID = "dbID";
+    private static final String KEY_DEVICE_API_ID = "id";
+    private static final String KEY_DEVICE_ID = "deviceId";
+    private static final String KEY_DEVICE_TYPE = "deviceType";
+    private static final String KEY_DEVICE_NAME = "deviceName";
+    private static final String KEY_DEVICE_GROUP = "deviceGroup";
+    // Table Columns groups
+    private static final String KEY_DB_GID = "dbID";
+    private static final String KEY_GROUP_ID = "groupId";
+    private static final String KEY_GROUP_NAME = "groupName";
 
-**Usage**
-
+**Usage For user data**
     
    //creates db object
     private SQLiteHandler db = new SQLiteHandler(getApplicationContext());
-
     //returns hashmap containing all colums on the db    
     HashMap<String, String> user = db.getUserDetails();
-
     //hashmap has Key pair values, to find value you are looking for check the Table columns names
     String accessToken = user.get("access_token");
+
+**Usage For photon data**
+
+    //create db object
+    private SQLiteHandler db = new SQLiteHandler(getApplicationContext());
+    //cerate api calls object
+    apiCalls = new APICalls(getContext());
+    //call method from apicalls that updates relevant data
+    apiCalls.getAllPhotons();
+    //get all photons from db
+    List<Photon> photonList = db.getAllPhotons();
+
+    
