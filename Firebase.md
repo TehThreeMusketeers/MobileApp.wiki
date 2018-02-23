@@ -1,5 +1,4 @@
 # What is Firebase?
-<iframe width="412" height="232" src="https://www.youtube.com/embed/sioEY4tWmLI?list=PLl-K7zZEsYLmOF_07IayrTntevxtbUxDL" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
 It's a set of [tools](https://firebase.google.com/docs/android/setup?authuser=0) that provide us with useful functionality. We're mostly interested in the [messaging](https://firebase.google.com/docs/cloud-messaging/?authuser=0) service, which allows our server to send notifications to our app, as relevant things happen to the photons in the user environment.
 
