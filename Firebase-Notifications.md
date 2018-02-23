@@ -8,4 +8,4 @@ Most of the low-level stuff is already dealt with. All we need to do is add Fire
 
 After the token is generated, it's sent to our server using one of the endpoints. Once the server has it, it ties it to the account that was logged in at the time. If the token is refreshed, a PATCH request is made and the token is updated.
 
-The FirebaseMessagingService handles receiveing messages from the server. Once a message is received, we use the SETNotifications class to convert the message into a visible notification on the user's device.
+## The FirebaseMessagingService handles receiveing messages from the server. Once a message is received, we use the SETNotifications class to convert the message into a visible notification on the user's device.
